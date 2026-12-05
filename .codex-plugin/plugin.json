@@ -1,0 +1,44 @@
+{
+  "name": "price-action-backtest-plugin",
+  "version": "0.2.0",
+  "description": "Agent-native price action backtesting workflow for Webull market-data import, technical analysis, signal validation, and QuantSeras-style visualization reports.",
+  "author": {
+    "name": "nutdnuy",
+    "url": "https://github.com/nutdnuy"
+  },
+  "homepage": "https://github.com/nutdnuy/price-action-backtest-plugin",
+  "repository": "https://github.com/nutdnuy/price-action-backtest-plugin",
+  "license": "MIT",
+  "keywords": [
+    "backtest",
+    "technical-analysis",
+    "webull",
+    "market-data",
+    "price-action",
+    "plotly",
+    "quant",
+    "claude-code",
+    "codex-agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Price Action Backtest",
+    "shortDescription": "Backtest OHLCV or Webull historical bars with reports.",
+    "longDescription": "A Claude Code and Codex plugin for reproducible price-action and technical-analysis backtesting. The workflow can import read-only Webull historical bars to a local OHLCV CSV, compute common indicators, run deterministic long/cash signal backtests with costs and lookahead controls, export artifacts, audit outputs, and create QuantSeras-style dark HTML reports.",
+    "developerName": "nutdnuy",
+    "category": "Data & Analytics",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/nutdnuy/price-action-backtest-plugin",
+    "defaultPrompt": [
+      "Backtest this OHLCV CSV.",
+      "Fetch Webull historical bars and backtest them.",
+      "Create a technical analysis report.",
+      "Audit this backtest for leakage."
+    ],
+    "brandColor": "#69F0AE"
+  }
+}
